@@ -13,7 +13,7 @@
   --paper-3:#DED1B7;
   --ink:#1D1913;
   --ink-2:#4C4335;
-  --ink-3:#7A6D58;
+  --ink-3:#6B5E4A;
   --line:rgba(29,25,19,.16);
   --line-strong:rgba(29,25,19,.34);
   --olive:#3C4A33;
@@ -34,14 +34,14 @@ html[data-theme="night"]{
   --paper-3:#2A241A;
   --ink:#EDE2CC;
   --ink-2:#B9AA90;
-  --ink-3:#8C7D66;
+  --ink-3:#9E8E76;
   --line:rgba(237,226,204,.14);
   --line-strong:rgba(237,226,204,.30);
   --olive:#93A57F;
   --olive-2:#6E805D;
   --brass:#D2A45F;
   --brass-2:#E4BC7C;
-  --wax:#D0604A;
+  --wax:#D56852;
   --map-water:#769393;
   --shadow:0 30px 80px -20px rgba(0,0,0,.72);
 }
@@ -467,13 +467,15 @@ html[dir="rtl"] .mission::before{left:auto;right:-1px}
    ============================================================ */
 .comms{
   --comms-ink:#F3EAD8;--comms-mute:rgba(243,234,216,.74);
-  --comms-faint:rgba(243,234,216,.5);--comms-line:rgba(243,234,216,.26);
+  --comms-faint:rgba(243,234,216,.78);--comms-line:rgba(243,234,216,.26);
+  --comms-accent:#EACB90;
   background:var(--olive);color:var(--comms-ink);
   border-top:1px solid var(--line-strong);
 }
 html[data-theme="night"] .comms{
   --comms-ink:var(--ink);--comms-mute:var(--ink-2);
   --comms-faint:var(--ink-3);--comms-line:var(--line-strong);
+  --comms-accent:var(--brass);
   background:var(--paper-2);
 }
 .comms-inner{
@@ -481,7 +483,7 @@ html[data-theme="night"] .comms{
   display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);
   gap:clamp(32px,6vw,96px);align-items:center;
 }
-.comms .eyebrow{color:color-mix(in srgb,var(--brass-2) 82%,var(--comms-ink))}
+.comms .eyebrow{color:color-mix(in srgb,var(--brass-2) 60%,var(--comms-ink))}
 .comms h2{color:var(--comms-ink);max-width:16ch}
 .comms-copy > p:not(.eyebrow){margin:16px 0 0;max-width:52ch;font-size:15px;line-height:1.7;color:var(--comms-mute)}
 .comms-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
@@ -497,9 +499,9 @@ html[data-theme="night"] .comms{
 .comms-status{
   display:inline-flex;align-items:center;gap:8px;
   font-family:var(--font-mono);font-size:8px;letter-spacing:.16em;
-  text-transform:uppercase;color:var(--brass-2);
+  text-transform:uppercase;color:var(--comms-accent);
 }
-html[data-theme="night"] .comms-status{color:var(--brass)}
+html[data-theme="night"] .comms-status{color:var(--comms-accent)}
 .comms-status i{
   width:6px;height:6px;border-radius:50%;background:currentColor;
   animation:pulse 2.4s infinite;
