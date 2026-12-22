@@ -632,7 +632,7 @@ html[lang="ar"] .hero-lede { line-height: 1.72; }
 /* Console / strength snapshot card */
 .console {
   position: relative;
-  padding: 20px 20px 18px;
+  padding: 18px 18px 16px;
   border: 1px solid var(--panel-line);
   border-radius: 20px;
   background:
@@ -649,18 +649,18 @@ html[data-theme="night"] .console { box-shadow: 0 34px 80px -36px rgba(0, 0, 0, 
   display: flex;
   align-items: center;
   gap: 10px;
-  padding-block-end: 14px;
+  padding-block-end: 12px;
   border-bottom: 1px solid var(--panel-line);
 }
-.console-title { color: var(--on-panel); font-weight: 600; letter-spacing: .13em; }
-.console-span { color: var(--on-panel-2); font-size: .7rem; letter-spacing: .05em; }
+.console-title { color: var(--on-panel); font-size: .69rem; font-weight: 600; letter-spacing: .13em; }
+.console-span { color: var(--on-panel-2); font-size: .69rem; letter-spacing: .05em; }
 .console-live {
   display: inline-flex;
   align-items: center;
   gap: 6px;
   margin-inline-start: auto;
   color: var(--panel-amber);
-  font-size: .7rem;
+  font-size: .69rem;
   letter-spacing: .13em;
 }
 .console-live i {
@@ -678,10 +678,10 @@ html[data-theme="night"] .console { box-shadow: 0 34px 80px -36px rgba(0, 0, 0, 
 .sig-row {
   position: relative;
   display: grid;
-  grid-template-columns: 22px minmax(0, 1fr);
-  gap: 12px;
+  grid-template-columns: 20px minmax(0, 1fr);
+  gap: 10px;
   align-items: start;
-  padding-block: 9px;
+  padding-block: 8px;
   padding-inline: 2px 6px;
   border-radius: 8px;
   color: var(--on-panel);
@@ -695,10 +695,10 @@ html[data-theme="night"] .console { box-shadow: 0 34px 80px -36px rgba(0, 0, 0, 
 .sig-bars {
   display: flex;
   align-items: flex-end;
-  gap: 2.5px;
-  inline-size: 22px;
-  block-size: 22px;
-  margin-block-start: 4px;
+  gap: 2px;
+  inline-size: 20px;
+  block-size: 20px;
+  margin-block-start: 3px;
   direction: ltr;
 }
 .sig-bars i {
@@ -725,7 +725,7 @@ html[data-theme="night"] .console { box-shadow: 0 34px 80px -36px rgba(0, 0, 0, 
 .sig-name {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: .96rem;
+  font-size: .86rem;
   line-height: 1.25;
   letter-spacing: -.01em;
   color: var(--on-panel);
@@ -734,15 +734,15 @@ html[data-theme="night"] .console { box-shadow: 0 34px 80px -36px rgba(0, 0, 0, 
 html[lang="ar"] .sig-name { line-height: 1.45; letter-spacing: 0; }
 .sig-proof {
   color: var(--panel-amber);
-  font-size: .7rem;
+  font-size: .69rem;
   letter-spacing: .05em;
   white-space: nowrap;
 }
 html[lang="ar"] .sig-proof { letter-spacing: 0; }
-.sig-can { color: var(--on-panel); font-size: .78rem; line-height: 1.38; }
+.sig-can { color: var(--on-panel); font-size: .73rem; line-height: 1.4; }
 .sig-tools {
   color: var(--on-panel-2);
-  font-size: .7rem;
+  font-size: .69rem;
   line-height: 1.4;
   letter-spacing: .03em;
 }
@@ -751,20 +751,20 @@ html[lang="ar"] .sig-proof { letter-spacing: 0; }
 .console-foot {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px;
-  padding-block-start: 14px;
+  gap: 8px;
+  padding-block-start: 12px;
   border-top: 1px solid var(--panel-line);
 }
 .stat { display: flex; flex-direction: column; gap: 2px; }
 .stat-val {
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: .96rem;
+  font-size: .88rem;
   line-height: 1.25;
   letter-spacing: .01em;
   color: var(--on-panel);
 }
-.stat-label { color: var(--on-panel-2); font-size: .7rem; letter-spacing: .1em; }
+.stat-label { color: var(--on-panel-2); font-size: .69rem; letter-spacing: .1em; }
 
 .hero-foot { display: flex; padding-block-end: 6px; }
 .scroll-cue {
@@ -1581,12 +1581,12 @@ html[lang="ar"] .contact h2 { line-height: 1.3; letter-spacing: 0; }
   .hero-actions .link-arrow { min-block-size: 44px; }
 
   .console { padding: 16px 14px 14px; border-radius: 16px; }
-  .sig-row { gap: 10px; padding-block: 9px; padding-inline: 1px 4px; }
-  .sig-name { font-size: .92rem; }
-  .sig-can { font-size: .76rem; }
+  .sig-row { gap: 9px; padding-block: 8px; padding-inline: 1px 4px; }
+  .sig-name { font-size: .84rem; }
+  .sig-can { font-size: .73rem; }
   .console-foot { gap: 6px; }
-  .stat-val { font-size: .86rem; }
-  .stat-label { font-size: .7rem; letter-spacing: .06em; }
+  .stat-val { font-size: .82rem; }
+  .stat-label { font-size: .69rem; letter-spacing: .06em; }
 
   .str-card { padding: 20px 16px; border-radius: 16px; }
   .str-card::before { inset-inline-start: 16px; }
@@ -1611,9 +1611,9 @@ html[lang="ar"] .contact h2 { line-height: 1.3; letter-spacing: 0; }
   .console-span { display: none; }
   .sig-row { gap: 8px; }
   .sig-bars { inline-size: 19px; }
-  .sig-proof { font-size: .7rem; letter-spacing: .03em; }
-  .sig-tools { font-size: .7rem; letter-spacing: .02em; }
-  .sig-can { font-size: .74rem; }
+  .sig-proof { font-size: .69rem; letter-spacing: .03em; }
+  .sig-tools { font-size: .69rem; letter-spacing: .02em; }
+  .sig-can { font-size: .71rem; }
 }
 
 /* ============================================================
