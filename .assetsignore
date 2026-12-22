@@ -6,6 +6,7 @@
 .dev.vars*
 .env*
 node_modules
+mockups
 README.md
 wrangler.jsonc
 package.json
