@@ -579,7 +579,7 @@ html[lang="ar"] .status-pill { letter-spacing: 0; }
   margin-inline-start: -.045em;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(3.4rem, 8.4vw, 7.8rem);
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
   line-height: .9;
   letter-spacing: -.045em;
   text-wrap: balance;
@@ -598,7 +598,7 @@ html[lang="ar"] .status-pill { letter-spacing: 0; }
 
 html[lang="ar"] .hero-title {
   margin-inline-start: 0;
-  font-size: clamp(3rem, 7.4vw, 6.8rem);
+  font-size: clamp(2.4rem, 5.4vw, 4.8rem);
   line-height: 1.18;
   letter-spacing: 0;
   font-weight: 700;
