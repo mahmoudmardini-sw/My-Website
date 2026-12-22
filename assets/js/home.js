@@ -585,7 +585,7 @@
   function applyTheme(theme, opts) {
     opts = opts || {};
     root.dataset.theme = theme === "night" ? "night" : "day";
-    if (themeMeta) themeMeta.setAttribute("content", root.dataset.theme === "night" ? "#11100E" : "#F2F1EC");
+    if (themeMeta) themeMeta.setAttribute("content", root.dataset.theme === "night" ? "#11100E" : "#DECBAA");
     updateToggleLabel();
     if (opts.persist !== false) store("mm-theme", root.dataset.theme);
   }
