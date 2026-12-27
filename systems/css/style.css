@@ -263,6 +263,7 @@ main:focus, main:focus-visible { outline: none; }
 .plan-sub { margin-top: 4px; font-size: 14px; color: var(--ink-3); }
 .plan-price { margin-top: 16px; font-family: var(--font-d); font-size: clamp(30px, 3.2vw, 40px); font-weight: 500; line-height: 1; letter-spacing: -.03em; }
 .plan-price small { font-family: var(--font-b); font-size: 14px; font-weight: 400; letter-spacing: 0; color: var(--ink-2); }
+.plan-old { display: block; margin-top: 8px; font-family: var(--font-m); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); text-decoration: line-through; }
 .plan-meta { margin-top: 8px; font-family: var(--font-m); font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--ink-3); }
 .plan p.desc { margin-top: 14px; font-size: 15px; line-height: 1.55; color: var(--ink-2); }
 .plan ul { margin-top: 14px; border-top: 1px solid var(--rule); }
@@ -284,6 +285,15 @@ main:focus, main:focus-visible { outline: none; }
 }
 .rate-note b { color: var(--ink); font-weight: 500; }
 .rate-note span { white-space: nowrap; }
+.offers {
+  margin-top: 24px; padding: 18px 22px;
+  border-inline-start: 2px solid var(--cobalt);
+  background: rgba(31, 58, 138, .06);
+}
+.offers-title { font-family: var(--font-m); font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--cobalt); }
+.offers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 28px; margin-top: 12px; }
+.offers h3 { font-family: var(--font-d); font-size: 18px; font-weight: 500; line-height: 1.2; letter-spacing: -.015em; }
+.offers p { margin-top: 4px; font-size: 14px; line-height: 1.5; color: var(--ink-2); }
 
 /* Proof */
 .proof-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 34px); }
@@ -397,6 +407,9 @@ main:focus, main:focus-visible { outline: none; }
   .rate-note span { white-space: normal; }
   .facts > div { grid-template-columns: 96px minmax(0, 1fr); gap: 10px; }
   .contact-side div { grid-template-columns: 96px minmax(0, 1fr); gap: 10px; }
+}
+@media (max-width: 900px) {
+  .offers-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
 }
 @media (max-width: 520px) {
   .brand-name { font-size: 13px; }
