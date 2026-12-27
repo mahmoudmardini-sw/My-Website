@@ -6,10 +6,10 @@ Live: <https://cv.mardini-ing.workers.dev/>
 
 ## Highlights
 
-- **Hero title block:** oversized name over a duotone Edge AI circuit-brain visual, a specification table (base, status, languages, focus), and one continuous path — Embedded → Edge → Cloud → AI. Fast actions: 2-page CV PDF, Calendly call and email.
-- **Work:** three numbered project rows without cards or figures — Volvo XC90 overhead module, embedded Linux on industrial hardware, self-hosted edge cloud & agent lab.
+- **Hero title block:** oversized name over a duotone Edge AI circuit-brain visual, a compact facts panel (base, status, languages) and the path Embedded → Edge → Cloud → AI. Fast actions: 2-page CV PDF, Calendly call and email.
+- **Work:** three text-led project rows without cards, figures or filler reference codes — Volvo XC90 overhead module, embedded Linux on industrial hardware, self-hosted edge cloud & agent lab.
 - **Experience:** compact three-row table (newest first) plus earlier hardware and embedded roles at Mercedes-Benz VAN, Odelo, Volvo XC90 and JDM Innovation. The full history, education and languages live in the CV.
-- **About:** IKIGAI note, two-paragraph working philosophy and a 2×2 specification list.
+- **About:** short pull quote, two-paragraph working philosophy and a compact focus / core-stack list.
 - **Contact:** full-width cobalt band with large email link, 20-minute call booking, CV download, live Essen clock, availability, base and languages.
 - **Day / night themes:** warm tan paper by day (default), graphite by night. The choice is saved in `localStorage` (`mm-theme`).
 - **Trilingual:** English, German and Arabic with full RTL layout and Arabic typography (`IBM Plex Sans Arabic`). Saved in `localStorage` (`mm-lang`).
