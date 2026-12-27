@@ -22,6 +22,12 @@ Live: <https://cv.mardini-ing.workers.dev/>
 .
 ├── index.html                     # BLUEPRINT one-pager, metadata, inline head bootstrap
 ├── cv.html                        # Clean recruiter CV view (noindex, English HTML)
+├── systems/                       # Mardini Systems — German freelance site (/systems/)
+│   ├── index.html                 # Services, pricing, references, process, about, contact
+│   ├── impressum.html             # Impressum (add full street address + VAT ID before launch)
+│   ├── datenschutz.html           # Privacy policy (self-hosted fonts, no tracking)
+│   ├── css/style.css              # Shared styles + self-hosted @font-face
+│   └── assets/                    # Fonts, OG image, favicon, hero visual
 ├── assets/
 │   ├── css/home.css               # Tokens, themes, layout, RTL, motion
 │   ├── js/home.js                 # i18n dictionaries + language/theme/clock/reveals runtime
@@ -62,6 +68,14 @@ Precedence: query parameter → saved preference → default theme `day` / brows
 - **Social image:** `assets/og-image.png` must stay at 1200×630 to match the Open Graph metadata.
 - **CV:** `assets/mahmoud-mardini-cv.pdf` is the 2-page German CV. When it changes, update `hero_fineprint` in all three dictionaries and the static fallback in `index.html`. `cv.html` stays as a noindex English HTML CV view.
 - **Cache busting:** after changing `home.css`, `home.js`, `og-image.png` or the favicon, bump the `?v=` query in `index.html` (CSS/JS links and the `og:image` / `twitter:image` URLs) so Cloudflare's edge serves the new build.
+
+## Mardini Systems — freelance site
+
+The German B2B site for **Mardini Systems** (Embedded Linux & Hardware Design) lives under `/systems/` on the same domain: <https://cv.mardini-ing.workers.dev/systems/>. It is self-contained (own CSS, self-hosted fonts, hero image, favicon, OG image) and has no external requests, no cookies and no tracking.
+
+- **Sections:** Hero, Leistungen (Embedded Linux / Hardware Design), Preise (Design Review 790 €, Bring-up Sprint ab 5.900 €, Betreuung ab 1.280 €/Monat; Stundensatz 85 €, Tagessatz 680 €), Referenzen, Ablauf, Über mich, Kontakt.
+- **Legal:** `systems/impressum.html` and `systems/datenschutz.html`. Before promoting the site, replace the bracketed placeholders in both pages with the full street address, postal code and VAT ID (if applicable), and adjust the “zzgl. 19 % MwSt.” note if small-business VAT rules apply.
+- **Preise:** all prices are stored directly in `systems/index.html` (section `#preise`); update them there.
 
 ## Credits
 
