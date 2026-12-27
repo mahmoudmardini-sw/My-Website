@@ -55,6 +55,23 @@
   --ease: cubic-bezier(.22, .61, .36, 1);
 }
 
+html[data-theme="night"] {
+  color-scheme: dark;
+  --paper: #15110D;
+  --paper-2: #1E1914;
+  --ink: #F2EBDD;
+  --ink-2: #D2C8B8;
+  --ink-3: #A19381;
+  --rule: rgba(242, 235, 221, .15);
+  --rule-2: rgba(242, 235, 221, .34);
+  --cobalt: #8FA9EA;
+  --verm: #FF7A5F;
+  --band: #1B2F66;
+  --band-ink: #F6EFE3;
+  --band-mute: #D5CEC2;
+  --band-line: rgba(246, 239, 227, .22);
+}
+
 *, *::before, *::after { box-sizing: border-box; }
 * { margin: 0; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -101,7 +118,7 @@ main:focus, main:focus-visible { outline: none; }
 .dot {
   width: 7px; height: 7px; border-radius: 50%; flex: none;
   background: var(--verm);
-  box-shadow: 0 0 0 3px rgba(180, 55, 31, .14);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--verm) 14%, transparent);
 }
 
 /* ---------- Buttons ---------- */
@@ -166,6 +183,17 @@ main:focus, main:focus-visible { outline: none; }
   font-family: var(--font-m); font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
   color: var(--ink-2); white-space: nowrap;
 }
+.theme-btn {
+  display: grid; place-items: center;
+  width: 32px; height: 32px; padding: 0; flex: none;
+  border: 1px solid var(--rule-2);
+  background: transparent;
+  cursor: pointer;
+  transition: border-color .2s var(--ease), color .2s var(--ease);
+}
+.theme-btn:hover { border-color: var(--cobalt); color: var(--cobalt); }
+html[data-theme="day"] .icon-sun { display: none; }
+html[data-theme="night"] .icon-moon { display: none; }
 
 /* ---------- Hero ---------- */
 .hero { position: relative; overflow: hidden; border-bottom: 1px solid var(--rule-2); }
@@ -177,6 +205,10 @@ main:focus, main:focus-visible { outline: none; }
   opacity: .30;
   -webkit-mask-image: radial-gradient(ellipse 70% 80% at 50% 50%, #000 20%, rgba(0, 0, 0, .55) 55%, transparent 85%);
   mask-image: radial-gradient(ellipse 70% 80% at 50% 50%, #000 20%, rgba(0, 0, 0, .55) 55%, transparent 85%);
+}
+html[data-theme="night"] .hero-bg {
+  background-image: url("../assets/hero-edge-ai-night.webp");
+  opacity: .42;
 }
 .hero-grid {
   position: relative; z-index: 1;
@@ -246,7 +278,7 @@ main:focus, main:focus-visible { outline: none; }
 .bridge {
   margin-top: 26px; padding: 18px 22px;
   border-inline-start: 2px solid var(--cobalt);
-  background: rgba(31, 58, 138, .06);
+  background: color-mix(in srgb, var(--cobalt) 8%, transparent);
   font-family: var(--font-d); font-size: clamp(18px, 2vw, 23px); letter-spacing: -.02em; color: var(--ink);
 }
 
@@ -288,7 +320,7 @@ main:focus, main:focus-visible { outline: none; }
 .offers {
   margin-top: 24px; padding: 18px 22px;
   border-inline-start: 2px solid var(--cobalt);
-  background: rgba(31, 58, 138, .06);
+  background: color-mix(in srgb, var(--cobalt) 8%, transparent);
 }
 .offers-title { font-family: var(--font-m); font-size: 11px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--cobalt); }
 .offers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 28px; margin-top: 12px; }
