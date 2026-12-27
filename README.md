@@ -1,18 +1,18 @@
 # Mahmoud Mardini — Personal Website
 
-Personal portfolio for **Mahmoud Mardini**, a systems engineer in Essen, NRW — from bare-metal firmware and embedded Linux to edge clouds and applied AI. The site is built as **BLUEPRINT**: a technical spec-sheet layout with warm tan paper, cobalt hairlines, typographic precision and a duotone Edge AI hero visual.
+Personal portfolio for **Mahmoud Mardini**, a systems engineer in Essen, NRW — from bare-metal firmware and embedded Linux to edge clouds and applied AI. The site is built as **BLUEPRINT**: a technical spec-sheet layout with warm tan paper, cobalt hairlines, typographic precision, a custom PCB-trace wordmark and a duotone Edge AI hero visual.
 
 Live: <https://cv.mardini-ing.workers.dev/>
 
 ## Highlights
 
-- **Hero title block:** oversized name over a duotone Edge AI circuit-brain visual, a compact facts panel (base, status, languages) and the path Embedded → Edge → Cloud → AI. Fast actions: 2-page CV PDF, Calendly call and email.
+- **Hero title block:** the name drawn as a custom PCB-trace wordmark (cobalt copper traces, terminal pads and vias) layered over the duotone Edge AI circuit-brain visual, with the processor visible behind the letters, next to a scannable **What I know** panel — Embedded, Hardware, Linux, Cloud, Edge & AI. Fast actions: 2-page CV PDF, Calendly call and email.
 - **Work:** three text-led project rows without cards, figures or filler reference codes — Volvo XC90 overhead module, embedded Linux on industrial hardware, self-hosted edge cloud & agent lab.
 - **Experience:** compact three-row table (newest first) plus earlier hardware and embedded roles at Mercedes-Benz VAN, Odelo, Volvo XC90 and JDM Innovation. The full history, education and languages live in the CV.
 - **About:** short pull quote, two-paragraph working philosophy and a compact focus / core-stack list.
 - **Contact:** full-width cobalt band with large email link, 20-minute call booking, CV download, live Essen clock, availability, base and languages.
 - **Day / night themes:** warm tan paper by day (default), graphite by night. The choice is saved in `localStorage` (`mm-theme`).
-- **Trilingual:** English, German and Arabic with full RTL layout and Arabic typography (`IBM Plex Sans Arabic`). Saved in `localStorage` (`mm-lang`).
+- **Trilingual:** English, German and Arabic with full RTL layout and Arabic typography (`IBM Plex Sans Arabic`). The PCB wordmark stays Latin as the name mark in every language; its screen-reader label (`full_name`) is localised. Saved in `localStorage` (`mm-lang`).
 - **No build step:** plain HTML, CSS and JavaScript. Fonts come from Google Fonts; there are no runtime dependencies.
 - **Accessible and responsive:** 320 → 1440 px, no horizontal overflow, visible focus states, skip link, reduced-motion support, WCAG AA contrast.
 
@@ -57,7 +57,7 @@ Precedence: query parameter → saved preference → default theme `day` / brows
 
 - **Copy and translations:** text is marked with `data-i18n`, `data-i18n-html`, `data-i18n-aria`, `data-i18n-title` or `data-i18n-content` attributes in `index.html`. Update the matching keys in all three dictionaries in `assets/js/home.js`.
 - **Theme tokens:** day tokens live in `:root`, night overrides under `html[data-theme="night"]` at the top of `assets/css/home.css`. The inline script in `<head>` applies the theme and language before first paint to avoid flashes; meta theme colors are `#E1CEB4` (day) and `#0E1116` (night).
-- **Hero visual:** the `.hero-bg` layer sits behind the hero copy and swaps `hero-edge-ai-day.webp` / `hero-edge-ai-night.webp` by theme. It is hidden in print and reduces cleanly on mobile.
+- **Hero visual + wordmark:** the `.hero-bg` layer sits behind `.hero-name-wrap` and swaps `hero-edge-ai-day.webp` / `hero-edge-ai-night.webp` by theme; its `background-size` / `background-position` tune how much of the processor shows behind the name (mirrored for RTL). The wordmark is an inline SVG inside `<h1 id="hero-title">`; letter shapes live in `<defs>` (`#pcb-m`, `#pcb-a`, `#pcb-h`, …) and are placed with `<use>` in two rows. It is hidden in print backgrounds and scales with the column on mobile.
 - **Anchors:** `#work`, `#experience`, `#about`, `#contact`; skip link targets `#top` (`<main id="top" tabindex="-1">`).
 - **Social image:** `assets/og-image.png` must stay at 1200×630 to match the Open Graph metadata.
 - **CV:** `assets/mahmoud-mardini-cv.pdf` is the 2-page German CV. When it changes, update `hero_fineprint` in all three dictionaries and the static fallback in `index.html`. `cv.html` stays as a noindex English HTML CV view.
