@@ -62,7 +62,7 @@ Precedence: query parameter → saved preference → default theme `day` / brows
 ## Editing content
 
 - **Copy and translations:** text is marked with `data-i18n`, `data-i18n-html`, `data-i18n-aria`, `data-i18n-title` or `data-i18n-content` attributes in `index.html`. Update the matching keys in all three dictionaries in `assets/js/home.js`.
-- **Theme tokens:** day tokens live in `:root`, night overrides under `html[data-theme="night"]` at the top of `assets/css/home.css`. The inline script in `<head>` applies the theme and language before first paint to avoid flashes; meta theme colors are `#E1CEB4` (day) and `#0E1116` (night).
+- **Theme tokens:** day tokens live in `:root`, night overrides under `html[data-theme="night"]` at the top of `assets/css/home.css`. The inline script in `<head>` applies the theme and language before first paint to avoid flashes; meta theme colors are `#E1CEB4` (day) and `#15110D` (night, warm graphite).
 - **Hero visual + name:** the `.hero-bg` layer sits behind `.hero-name-wrap` and swaps `hero-edge-ai-day.webp` / `hero-edge-ai-night.webp` by theme; its insets, `background-size` and `background-position` tune how much of the processor shows beside/behind the name (mirrored for RTL and retuned on mobile). The name is plain `<h1 id="hero-title">` text with `first_name` / `last_name` dictionary keys and `.line` spans for the staggered `hero-line` entrance animation (disabled under `prefers-reduced-motion` and in print).
 - **Anchors:** `#work`, `#experience`, `#about`, `#contact`; skip link targets `#top` (`<main id="top" tabindex="-1">`).
 - **Social image:** `assets/og-image.png` must stay at 1200×630 to match the Open Graph metadata.

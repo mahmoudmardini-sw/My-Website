@@ -35,21 +35,21 @@
 
 html[data-theme="night"] {
   color-scheme: dark;
-  --paper: #0E1116;
-  --paper-2: #151A21;
-  --ink: #EEF0EC;
-  --ink-2: #C3C8CE;
-  --ink-3: #959CA6;
-  --rule: rgba(238, 240, 236, .15);
-  --rule-2: rgba(238, 240, 236, .34);
+  --paper: #15110D;
+  --paper-2: #1E1914;
+  --ink: #F2EBDD;
+  --ink-2: #D2C8B8;
+  --ink-3: #A19381;
+  --rule: rgba(242, 235, 221, .15);
+  --rule-2: rgba(242, 235, 221, .34);
   --cobalt: #8FA9EA;
-  --cobalt-soft: #1A2337;
-  --verm: #FF6A55;
+  --cobalt-soft: #1E2538;
+  --verm: #FF7A5F;
 
-  --band: #101B38;
-  --band-ink: #EDF0F7;
-  --band-mute: #B9C5E1;
-  --band-line: rgba(237, 240, 247, .22);
+  --band: #1B2F66;
+  --band-ink: #F6EFE3;
+  --band-mute: #D5CEC2;
+  --band-line: rgba(246, 239, 227, .22);
 
   --ai-op: .34;
 }

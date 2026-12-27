@@ -337,7 +337,7 @@
   var $$ = function (s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); };
   var LANGS = ["en", "de", "ar"];
   var currentLang = LANGS.indexOf(root.lang) >= 0 ? root.lang : "en";
-  var THEME_COLORS = { day: "#E1CEB4", night: "#0E1116" };
+  var THEME_COLORS = { day: "#E1CEB4", night: "#15110D" };
 
   function dict(lang) { return I18N[lang] || I18N.en; }
   function store(key, value) { try { localStorage.setItem(key, value); } catch (e) {} }
