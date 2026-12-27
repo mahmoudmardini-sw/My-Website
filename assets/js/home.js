@@ -21,7 +21,8 @@
       theme_to_day: "Switch to day theme",
 
       hero_status: "Open to work · Essen, NRW",
-      full_name: "Mahmoud Mardini",
+      first_name: "Mahmoud",
+      last_name: "Mardini",
       hero_lede: "Embedded C/C++, Yocto Linux, AWS and edge AI — five years of building hardware and software that hold up in the real world.",
       cta_cv: "Download CV",
       cta_call: "Book a call",
@@ -129,7 +130,8 @@
       theme_to_day: "Zum Tagmodus wechseln",
 
       hero_status: "Offen für neue Aufgaben · Essen, NRW",
-      full_name: "Mahmoud Mardini",
+      first_name: "Mahmoud",
+      last_name: "Mardini",
       hero_lede: "Embedded C/C++, Yocto-Linux, AWS und Edge-KI — fünf Jahre Erfahrung mit Systemen, die halten.",
       cta_cv: "CV herunterladen",
       cta_call: "Gespräch buchen",
@@ -237,7 +239,8 @@
       theme_to_day: "التبديل إلى الوضع النهاري",
 
       hero_status: "متاح للعمل · إيسن، \u2066NRW\u2069",
-      full_name: "محمود مارديني",
+      first_name: "محمود",
+      last_name: "مارديني",
       hero_lede: "\u2066C/C++\u2069 المدمج، ولينكس \u2066Yocto\u2069، و\u2066AWS\u2069، والذكاء الاصطناعي الطرفي — خمس سنوات من بناء عتاد وبرمجيات تصمد في العالم الحقيقي.",
       cta_cv: "حمّل السيرة الذاتية",
       cta_call: "احجز مكالمة",
