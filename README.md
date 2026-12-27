@@ -73,7 +73,7 @@ Precedence: query parameter → saved preference → default theme `day` / brows
 
 The German B2B site for **Mardini Systems** (Embedded Linux & Hardware Design) lives under `/systems/` on the same domain: <https://cv.mardini-ing.workers.dev/systems/>. It is self-contained (own CSS, self-hosted fonts, hero image, favicon, OG image) and has no external requests, no cookies and no tracking.
 
-- **Sections:** Hero, Leistungen (Embedded Linux / Hardware Design), Preise (Design Review 790 €, Bring-up Sprint ab 5.900 €, Betreuung ab 1.280 €/Monat; Stundensatz 85 €, Tagessatz 680 €), Referenzen, Ablauf, Über mich, Kontakt.
+- **Sections:** Hero, Leistungen (Embedded Linux / Hardware Design), Preise (Design Review 750 €, Bring-up Sprint ab 5.900 €, Betreuung 4.800 €/Monat für 8 Tage; Stundensatz 75 €, Tagessatz 600 €; die ersten 3 Erstgespräche kostenlos), Referenzen, Ablauf, Über mich, Kontakt.
 - **Legal:** `systems/impressum.html` and `systems/datenschutz.html`. Before promoting the site, replace the bracketed placeholders in both pages with the full street address, postal code and VAT ID (if applicable), and adjust the “zzgl. 19 % MwSt.” note if small-business VAT rules apply.
 - **Preise:** all prices are stored directly in `systems/index.html` (section `#preise`); update them there.
 
