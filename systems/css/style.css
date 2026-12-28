@@ -177,6 +177,8 @@ main:focus, main:focus-visible { outline: none; }
   transition: color .2s var(--ease);
 }
 .site-nav a:hover { color: var(--ink); }
+.site-nav a.nav-back { color: var(--cobalt); }
+.site-nav a.nav-back:hover { text-decoration: underline; text-underline-offset: 3px; }
 .head-cta { display: flex; align-items: center; gap: 14px; }
 .status {
   display: inline-flex; align-items: center; gap: 8px;
@@ -401,11 +403,20 @@ html[data-theme="night"] .hero-bg {
 .hero-panel { animation: ms-rise .7s var(--ease) .12s both; }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1160px) {
+@media (max-width: 1300px) {
   .site-nav { gap: 20px; }
   .status { display: none; }
 }
 @media (max-width: 1020px) {
+  .site-head { position: static; }
+  .head-in { height: auto; flex-wrap: wrap; padding-block: 12px; row-gap: 11px; column-gap: 16px; }
+  .head-cta { margin-inline-start: auto; }
+  .site-nav {
+    order: 3; width: 100%; margin-inline-start: 0;
+    flex-wrap: wrap; justify-content: flex-start; gap: 8px 16px;
+    padding-top: 10px; border-top: 1px solid var(--rule);
+  }
+  .site-nav a { font-size: 10.5px; letter-spacing: .05em; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .hero-bg { width: 620px; right: -220px; opacity: .24; }
   .hero-panel { border-inline-start: 0; padding-inline-start: 0; }
@@ -416,17 +427,6 @@ html[data-theme="night"] .hero-bg {
   .contact-grid { grid-template-columns: minmax(0, 1fr); gap: 34px; }
   .pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .about-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-}
-@media (max-width: 900px) {
-  .site-head { position: static; }
-  .head-in { height: auto; flex-wrap: wrap; padding-block: 12px; row-gap: 11px; column-gap: 16px; }
-  .head-cta { margin-inline-start: auto; }
-  .site-nav {
-    order: 3; width: 100%; margin-inline-start: 0;
-    justify-content: space-between; gap: 8px;
-    padding-top: 10px; border-top: 1px solid var(--rule);
-  }
-  .site-nav a { font-size: 10.5px; letter-spacing: .05em; }
 }
 @media (max-width: 700px) {
   .hero-grid { padding-top: 28px; padding-bottom: 36px; }
@@ -445,6 +445,7 @@ html[data-theme="night"] .hero-bg {
 }
 @media (max-width: 520px) {
   .brand-name { font-size: 13px; }
+  .legal-wrap h1 { font-size: clamp(24px, 8vw, 32px); overflow-wrap: anywhere; }
   .hero h1 { font-size: clamp(38px, 12vw, 52px); }
   .process-grid { grid-template-columns: minmax(0, 1fr); }
   .actions .btn { flex: 1 1 auto; justify-content: space-between; }

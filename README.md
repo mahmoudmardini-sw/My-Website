@@ -71,7 +71,7 @@ Precedence: query parameter → saved preference → default theme `day` / brows
 
 ## Mardini Systems — freelance site
 
-The German B2B site for **Mardini Systems** (Embedded Linux & Hardware Design) lives under `/systems/` on the same domain: <https://cv.mardini-ing.workers.dev/systems/>. It is linked from the main navigation as **Freelance** and is self-contained (own CSS, self-hosted fonts, hero image, favicon, OG image) with no external requests, no cookies and no tracking.
+The German B2B site for **Mardini Systems** (Embedded Linux & Hardware Design) lives under `/systems/` on the same domain: <https://cv.mardini-ing.workers.dev/systems/>. It is linked from the main navigation as **Freelance**, and its own header has a **← Portfolio** link back to the personal site (footer link remains). It is self-contained (own CSS, self-hosted fonts, hero image, favicon, OG image) with no external requests, no cookies and no tracking.
 
 - **Sections:** Hero, Leistungen (Embedded Linux / Hardware Design), Preise (Design Review 750 €, Bring-up Sprint (1 Woche) ab 2.900 €, Betreuung 3.600 €/Monat für 8 Tage statt 4.800 € = 25 % Paketrabatt; Kombi-Rabatt Review + Sprint ab 3.400 € statt 3.650 €; 5 % Vorauszahlungsrabatt auf Review/Sprint; Stundensatz 75 €, Tagessatz 600 €; die ersten 3 Erstgespräche kostenlos), Referenzen, Ablauf, Über mich, Kontakt.
 - **Theme:** day/night toggle in the header (`systems/js/theme.js`), sharing the `mm-theme` key and `?theme=day|night` override with the portfolio; night uses the warm espresso palette (`#15110D`) with light cobalt accents.
