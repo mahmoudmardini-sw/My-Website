@@ -782,6 +782,8 @@ html[lang="ar"] .mail { letter-spacing: 0; }
 @media (max-width: 560px) {
   .brand-name { font-size: 13px; }
   .brand { gap: 9px; }
+  .site-nav { gap: 6px; }
+  .site-nav a { font-size: 11px; letter-spacing: .04em; white-space: nowrap; }
   .hero-title { font-size: clamp(54px, 17vw, 76px); }
   .hero-grid { padding-top: 22px; }
   .actions { gap: 12px; }
